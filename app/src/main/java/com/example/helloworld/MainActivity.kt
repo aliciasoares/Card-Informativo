@@ -75,7 +75,7 @@ fun CardInformativo(modifier: Modifier = Modifier) {
                     fontWeight = FontWeight.Bold
                 )
                 Text(
-                    text = "Estudante de Desenvolvimento de Sistemas - SENAI",
+                    text = "Estudante de Desenvolvimento de Sistemas- SENAI",
                     fontSize = 16.sp,
                     modifier = Modifier.padding(top = 8.dp)
                 )
